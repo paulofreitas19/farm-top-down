@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0eb77aa22c27c40489fd172c934dee05, type: 3}
+  m_Name: Amelia
+  m_EditorClassIdentifier: 
+  actor: {fileID: 0}
+  speakerSprite: {fileID: 0}
+  sentence: 
+  dialogues:
+  - actorName: 
+    profile: {fileID: 0}
+    sentence:
+      portuguese: "Ol\xE1 feinho!"
+      english: Hello little ugly!
+      spanish: Hola feinho!
+  - actorName: 
+    profile: {fileID: 0}
+    sentence:
+      portuguese: "Seja bem vindo ao c\xFA do mundo, tamb\xE9m conhecido como Cachoeira
+        de Minas..."
+      english: Welcome to the asshole of the world, also known as Cachoeira de Minas...
+      spanish: "Bienvenidos al culo del mundo, tambi\xE9n conocido como Cachoeira
+        de Minas..."
+  - actorName: 
+    profile: {fileID: 0}
+    sentence:
+      portuguese: "Aqui \xE9 a terra dos viados, onde tem mais viados por metros
+        quadrados no mundo."
+      english: This is the land of faggots, where there are more faggots per square
+        meter in the world.
+      spanish: "Esta es la tierra de los maricones, donde hay m\xE1s maricones por
+        metro cuadrado en el mundo."
